@@ -1,17 +1,13 @@
 <h1 align="center">Hi, I'm Vijay D 👋</h1>
 
-<p align="center">
-  🚀 Aspiring Engineer | Open Source Contributor | Cybersecurity Enthusiast
-</p>
-
 ---
 
 ### 💡 About Me
-I'm a dedicated **Computer Science & Engineering** student with a passion for using technology to create meaningful change.
+I'm a dedicated **Computer Science & Engineering** Graduate with a passion for using technology to create meaningful change.
 
 I’m especially excited by:
 - 🤖 Artificial Intelligence & Machine Learning
-- 🧩 Full Stack & Mobile Development
+- 🧩 Full Stack Software Development
 - 💻 Cybersecurity and Quantum Tech
 - 🌍 Building projects that solve real-world problems
 
@@ -54,7 +50,7 @@ I’m especially excited by:
 - ✨ Generative AI & NLP tools 
 -    Cybersecurity and Quantum tech related concepts
 - 📚 Open-source EdTech platforms  
-- 📱 AI-based Android Apps
+- 📱 AI-based Fintech Projects
 
 ---
 
